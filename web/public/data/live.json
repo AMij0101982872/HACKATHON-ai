@@ -1049,6 +1049,12 @@
       "equity": 106214.58,
       "cash": -30890.42,
       "positions": 0
+    },
+    {
+      "ts": "2026-12-28T23:04:01.522811+00:00",
+      "equity": 106049.58,
+      "cash": -30890.42,
+      "positions": 0
     }
   ],
   "decisions": [
@@ -15962,21 +15968,87 @@
       "symbol": "TSLA",
       "action": "hold",
       "reason": "risk_guard : buffer de cash : -33390$ apr\u00e8s collat\u00e9ral < 2% equity (2124$)"
+    },
+    {
+      "ts": "2026-12-28T23:04:01.522761+00:00",
+      "symbol": "SPY",
+      "action": "hold",
+      "reason": "rapport cr\u00e9dit/largeur 13% < 15% \u2014 trop peu pay\u00e9"
+    },
+    {
+      "ts": "2026-12-28T23:04:01.522784+00:00",
+      "symbol": "QQQ",
+      "action": "hold",
+      "reason": "risk_guard : buffer de cash : -33390$ apr\u00e8s collat\u00e9ral < 2% equity (2121$)"
+    },
+    {
+      "ts": "2026-12-28T23:04:01.522789+00:00",
+      "symbol": "IWM",
+      "action": "hold",
+      "reason": "risk_guard : buffer de cash : -33390$ apr\u00e8s collat\u00e9ral < 2% equity (2121$)"
+    },
+    {
+      "ts": "2026-12-28T23:04:01.522791+00:00",
+      "symbol": "AAPL",
+      "action": "hold",
+      "reason": "risk_guard : buffer de cash : -33390$ apr\u00e8s collat\u00e9ral < 2% equity (2121$)"
+    },
+    {
+      "ts": "2026-12-28T23:04:01.522794+00:00",
+      "symbol": "MSFT",
+      "action": "hold",
+      "reason": "rapport cr\u00e9dit/largeur 13% < 15% \u2014 trop peu pay\u00e9"
+    },
+    {
+      "ts": "2026-12-28T23:04:01.522797+00:00",
+      "symbol": "NVDA",
+      "action": "hold",
+      "reason": "rapport cr\u00e9dit/largeur 9% < 15% \u2014 trop peu pay\u00e9"
+    },
+    {
+      "ts": "2026-12-28T23:04:01.522799+00:00",
+      "symbol": "AMD",
+      "action": "hold",
+      "reason": "risk_guard : buffer de cash : -33390$ apr\u00e8s collat\u00e9ral < 2% equity (2121$)"
+    },
+    {
+      "ts": "2026-12-28T23:04:01.522801+00:00",
+      "symbol": "META",
+      "action": "hold",
+      "reason": "risk_guard : buffer de cash : -33390$ apr\u00e8s collat\u00e9ral < 2% equity (2121$)"
+    },
+    {
+      "ts": "2026-12-28T23:04:01.522803+00:00",
+      "symbol": "GOOGL",
+      "action": "hold",
+      "reason": "risk_guard : buffer de cash : -33390$ apr\u00e8s collat\u00e9ral < 2% equity (2121$)"
+    },
+    {
+      "ts": "2026-12-28T23:04:01.522805+00:00",
+      "symbol": "AMZN",
+      "action": "hold",
+      "reason": "risk_guard : buffer de cash : -33390$ apr\u00e8s collat\u00e9ral < 2% equity (2121$)"
+    },
+    {
+      "ts": "2026-12-28T23:04:01.522807+00:00",
+      "symbol": "TSLA",
+      "action": "hold",
+      "reason": "risk_guard : buffer de cash : -33390$ apr\u00e8s collat\u00e9ral < 2% equity (2121$)"
     }
   ],
-  "generated_at": "2026-12-25T23:26:27.174442+00:00",
+  "generated_at": "2026-12-28T23:04:01.522811+00:00",
   "dry_run": false,
   "latest": {
-    "ts": "2026-12-25T23:26:27.174442+00:00",
+    "ts": "2026-12-28T23:04:01.522811+00:00",
     "dry_run": false,
-    "equity": 106214.58,
+    "equity": 106049.58,
     "cash": -30890.42,
-    "buying_power": 37662.08,
-    "start_of_day_equity": 106214.58,
+    "buying_power": 37579.58,
+    "start_of_day_equity": 106049.58,
     "high_water_mark": 106214.58,
     "last_equity": 106214.58,
-    "day_pl": 0.0,
-    "total_pl": 6214.58,
+    "day_pl": -165.0,
+    "total_pl": 6049.58,
     "open_positions": 0,
     "positions": [],
     "regimes": {
